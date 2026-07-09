@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            text-align: center;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid blue;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 8px;
+            margin: 8px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        #msg {
+            color: green;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Event Registration Form</h2>
+
+        <input type="text" id="name" placeholder="Enter Name" required><br>
+
+        <input type="email" id="email" placeholder="Enter Email" required><br>
+
+        <input type="tel" id="phone" placeholder="Enter Phone Number" required><br>
+
+        <input type="number" id="age" placeholder="Enter Age" required><br>
+
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select><br><br>
+
+        <button onclick="register()">Register</button>
+
+        <p id="msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
